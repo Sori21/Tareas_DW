@@ -1,0 +1,32 @@
+[
+    {
+        "id": "123",
+        "nombre": "Sori Aviles",
+        "telefono": "6676995667",
+        "correo": "sori@correo.com",
+        "domicilio": "vista lago 34 col. Sinaloa",
+        "fecha inicio credito": "12-05-2023",
+        "credito": 5000,
+        "activo": true
+    },
+    {
+        "id": "345",
+        "nombre": "Isabella Lopez",
+        "telefono": "6676989527",
+        "correo": "isa@correo.com",
+        "domicilio": "cerro verde 2345 col. Revolucion",
+        "fecha inicio credito": "12-05-2023",
+        "credito": 7000,
+        "activo": true
+    },
+    {
+        "id": "678",
+        "nombre": "Isaac Lopez",
+        "telefono": "6677419527",
+        "correo": "isaac@correo.com",
+        "domicilio": "milpas 2345 col. Barrancos",
+        "fecha inicio credito": "21-10-2025",
+        "credito": 8500,
+        "activo": true
+    }
+]
